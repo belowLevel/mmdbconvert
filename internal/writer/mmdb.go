@@ -32,6 +32,7 @@ func NewMMDBWriter(output io.Writer, cfg *config.Config, ipVersion int) (*MMDBWr
 		RecordSize:              cfg.Output.MMDB.RecordSize,
 		IPVersion:               ipVersion,
 		IncludeReservedNetworks: *cfg.Output.MMDB.IncludeReservedNetworks,
+		DisableIPv4Aliasing:     *cfg.Output.MMDB.DisableIPv4Aliasing,
 	})
 	if err != nil {
 		return nil, fmt.Errorf("creating MMDB tree: %w", err)

@@ -107,6 +107,7 @@ type MMDBConfig struct {
 	Languages               []string          `toml:"languages"`                 // List of languages (auto-populated from description if empty)
 	RecordSize              int               `toml:"record_size"`               // 24, 28, or 32, or 0 for the smallest that fits (default: 0)
 	IncludeReservedNetworks *bool             `toml:"include_reserved_networks"` // Include reserved networks (default: false)
+	DisableIPv4Aliasing     *bool             `toml:"disable_ipv4_aliasing"`
 }
 
 // NetworkConfig defines network column configuration.
